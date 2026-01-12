@@ -60,3 +60,5 @@ Projeto desenvolvido por **Paula**, como parte da atuação em **Business Proces
 
 ## 📜 Licença
 Este projeto é de uso interno e institucional da Pazza Incorporadora.  
+
+📄 [Manual de Atendimento Pazza - Versão Final](docs/Manual%20de%20Atendimento%20Pazza%20-%20VERSÃO%20FINAL.pdf)
